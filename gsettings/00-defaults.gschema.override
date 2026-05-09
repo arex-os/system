@@ -1,0 +1,10 @@
+[org.gnome.desktop.interface]
+clock-show-seconds=false
+enable-animations=true
+color-scheme='prefer-dark'
+
+[org.gnome.desktop.wm.preferences]
+button-layout='appmenu:minimize,maximize,close'
+
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/arexos/wallpaper.png'
